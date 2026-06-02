@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#faf8f5;
+    min-height:100vh;
+}
+
+/* Tombol kembali */
+.back{
+    display:inline-block;
+    margin:20px;
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.back:hover{
+    color:#d4af37;
+}
+
+/* Judul */
+h1{
+    text-align:center;
+    margin-top:20px;
+    margin-bottom:50px;
+    font-size:42px;
+    color:#222;
+}
+
+/* Timeline */
+.timeline{
+    max-width:900px;
+    margin:auto;
+    padding:0 20px 60px;
+    position:relative;
+}
+
+/* Garis tengah */
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:30px;
+    top:0;
+    width:4px;
+    height:100%;
+    background:#d4af37;
+}
+
+.item{
+    position:relative;
+    background:white;
+    padding:25px;
+    margin-bottom:30px;
+    margin-left:70px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* Titik timeline */
+.item::before{
+    content:"";
+    position:absolute;
+    left:-52px;
+    top:30px;
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    background:#d4af37;
+    border:4px solid white;
+}
+
+.item h2{
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+.item p{
+    color:#555;
+    line-height:1.6;
+}
+
+/* Tablet */
+@media(max-width:768px){
+
+    body{
+        padding:0;
+    }
+
+    h1{
+        font-size:32px;
+        margin-bottom:30px;
+    }
+
+    .timeline{
+        padding:0 15px 40px;
+    }
+
+    .timeline::before{
+        left:20px;
+    }
+
+    .item{
+        margin-left:45px;
+        padding:20px;
+    }
+
+    .item::before{
+        left:-35px;
+        width:16px;
+        height:16px;
+    }
+
+}
+
+/* HP Kecil */
+@media(max-width:480px){
+
+    h1{
+        font-size:26px;
+    }
+
+    .item{
+        padding:18px;
+    }
+
+    .item h2{
+        font-size:20px;
+    }
+
+    .item p{
+        font-size:14px;
+    }
+
+}

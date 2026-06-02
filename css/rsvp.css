@@ -1,0 +1,156 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#faf8f5;
+    min-height:100vh;
+}
+
+/* Tombol kembali */
+.back{
+    display:inline-block;
+    margin:20px;
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+.back:hover{
+    color:#d4af37;
+}
+
+/* Container */
+.container{
+    max-width:800px;
+    margin:auto;
+    padding:20px;
+}
+
+.container h1{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:40px;
+}
+
+/* Form */
+.rsvp-form{
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.rsvp-form input,
+.rsvp-form select,
+.rsvp-form textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+.rsvp-form input:focus,
+.rsvp-form select:focus,
+.rsvp-form textarea:focus{
+    border-color:#d4af37;
+}
+
+.rsvp-form textarea{
+    resize:none;
+}
+
+.rsvp-form button{
+
+    border:none;
+
+    background:#d4af37;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+}
+
+.rsvp-form button:hover{
+    background:#b89322;
+}
+
+/* Tablet */
+@media(max-width:768px){
+
+    .container h1{
+        font-size:34px;
+    }
+
+    .rsvp-form{
+        padding:25px;
+    }
+
+}
+
+/* Mobile */
+@media(max-width:480px){
+
+    .container{
+        padding:15px;
+    }
+
+    .container h1{
+        font-size:28px;
+    }
+
+    .subtitle{
+        font-size:14px;
+    }
+
+    .rsvp-form{
+        padding:20px;
+    }
+
+    .rsvp-form input,
+    .rsvp-form select,
+    .rsvp-form textarea{
+        font-size:14px;
+    }
+
+    .rsvp-form button{
+        font-size:14px;
+    }
+
+}

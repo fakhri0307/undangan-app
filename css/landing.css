@@ -1,0 +1,78 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+}
+
+.hero{
+    height:100vh;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.45)
+    ),
+    url('../assets/hero.png');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.content{
+    color:white;
+}
+
+.subtitle{
+    font-size:22px;
+    letter-spacing:3px;
+}
+
+.content h1{
+    font-family:'Playfair Display',serif;
+    font-size:90px;
+    margin:20px 0;
+}
+
+.content h1 span{
+    color:#d4af37;
+}
+
+.content p{
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+.btn{
+    text-decoration:none;
+    color:white;
+
+    background:#d4af37;
+
+    padding:15px 40px;
+
+    border-radius:50px;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#b38f20;
+}
+
+@media(max-width:768px){
+
+    .content h1{
+        font-size:50px;
+    }
+
+}
